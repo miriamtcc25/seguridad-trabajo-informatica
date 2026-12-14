@@ -1,5 +1,5 @@
 # 2. Riesgos derivados del uso de pantallas
-
+![Fatiga visual y uso de pantallas](https://www.google.com/imgres?q=Fatiga%20visual%20y%20uso%20de%20pantallas&imgurl=https%3A%2F%2Fimages.hoobaweb.com%2F1099%2Fimg-268-188%2Ffatoiga-digital.jpg&imgrefurl=https%3A%2F%2Fwww.opticaagusti.com%2Fes%2Fblog%2Fcomo-evitar-la-fatiga-visual-digital%2F&docid=1nic7zJ47K-VQM&tbnid=lKL6geuQBv6CTM&vet=12ahUKEwiX19ii_NKYAxXwVqQEHYJzLW0QnPAOegUI1gIQAA..i&w=268&h=188&hcb=2&ved=2ahUKEwiX19ii_NKYAxXwVqQEHYJzLW0QnPAOegUI1gIQAA)
 ## ¿Qué riesgos provoca el uso continuado de pantallas?
 
 En el sector informático, el ordenador es una herramienta fundamental. Sin embargo, pasar muchas horas delante de una pantalla sin unas condiciones adecuadas puede afectar a la salud y al bienestar de los trabajadores.
