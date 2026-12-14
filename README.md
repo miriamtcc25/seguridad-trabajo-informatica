@@ -1,4 +1,5 @@
-🛡️ SEGURIDAD EN EL TRABAJO – INFORMÁTICA
+## 🛡️ SEGURIDAD EN EL TRABAJO – INFORMÁTICA
+
 Prevención de riesgos laborales en el sector informático
 
 Proyecto educativo
