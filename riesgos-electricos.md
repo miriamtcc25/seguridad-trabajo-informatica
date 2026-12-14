@@ -29,8 +29,7 @@ Conectar demasiados dispositivos a una misma toma eléctrica puede superar su ca
 - Utilizar regletas homologadas y adecuadas para cada instalación.
 - Evitar encadenar varias regletas.
 - Distribuir correctamente los equipos entre las tomas disponibles.
-![Organización de cables y equipos informáticos](https://www.google.com/imgres?q=Organizaci%C3%B3n%20de%20cables%20y%20equipos%20inform%C3%A1ticos&imgurl=https%3A%2F%2Fsillaoficina365.es%2Fimg%2Fcms%2Fshutterstock_1185402148%2520(1).jpg&imgrefurl=https%3A%2F%2Fsillaoficina365.es%2Fblog%2Fordenar-cables-escritorio&docid=RNFvI-DOT8GF_M&tbnid=h5ZVBPhP7jfF6M&vet=12ahUKEwiSifvl_NKYAxXTVKQEHa8tFOoQnPAOegUI_QIQAA..i&w=1000&h=667&hcb=2&ved=2ahUKEwiSifvl_NKYAxXTVKQEHa8tFOoQnPAOegUI_QIQAA)
-### 3. Cortocircuitos e incendios
+![Organización de cables y equipos informáticos](https://www.google.com/imgres?q=Organizaci%C3%B3n%20de%20cables%20y%20equipos%20inform%C3%A1ticos&imgurl=https%3A%2F%2Fi.redd.it%2F9dqtk898wl4d1.jpeg&imgrefurl=https%3A%2F%2Fwww.reddit.com%2Fr%2FDeskCableManagement%2Fcomments%2F1d85s65%2Fi_need_helpsuggestions_with_how_to_handle_my%2F%3Ftl%3Des-es&docid=v_0Is0pAfUOBTM&tbnid=FPL42-mNvSm5jM&vet=12ahUKEwiSifvl_NKYAxXTVKQEHa8tFOoQnPAOegUIzQIQAA..i&w=3072&h=4080&hcb=2&ved=2ahUKEwiSifvl_NKYAxXTVKQEHa8tFOoQnPAOegUIzQIQAA)
 
 Un cable deteriorado, una conexión defectuosa o un equipo averiado pueden provocar un cortocircuito y generar un incendio.
 
