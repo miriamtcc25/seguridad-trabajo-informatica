@@ -29,9 +29,7 @@ Conectar demasiados dispositivos a una misma toma eléctrica puede superar su ca
 - Utilizar regletas homologadas y adecuadas para cada instalación.
 - Evitar encadenar varias regletas.
 - Distribuir correctamente los equipos entre las tomas disponibles.
-![Organización de cables y equipos informáticos](https://www.google.com/imgres?q=Organizaci%C3%B3n%20de%20cables%20y%20equipos%20inform%C3%A1ticos&imgurl=https%3A%2F%2Fi.redd.it%2F9dqtk898wl4d1.jpeg&imgrefurl=https%3A%2F%2Fwww.reddit.com%2Fr%2FDeskCableManagement%2Fcomments%2F1d85s65%2Fi_need_helpsuggestions_with_how_to_handle_my%2F%3Ftl%3Des-es&docid=v_0Is0pAfUOBTM&tbnid=FPL42-mNvSm5jM&vet=12ahUKEwiSifvl_NKYAxXTVKQEHa8tFOoQnPAOegUIzQIQAA..i&w=3072&h=4080&hcb=2&ved=2ahUKEwiSifvl_NKYAxXTVKQEHa8tFOoQnPAOegUIzQIQAA)
-
-Un cable deteriorado, una conexión defectuosa o un equipo averiado pueden provocar un cortocircuito y generar un incendio.
+![Organización de cables y equipos informáticos](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSI_dCIZkfcgyA-HNunPaVwH6Q1mfIUJ2S32pjP1sk3Ng&s=10)
 
 **Medidas preventivas:**
 - Mantener las instalaciones eléctricas en buen estado.
