@@ -1,5 +1,6 @@
 ## 2. TIPOS DE RIESGOS LABORALES EN INFORMÁTICA
 
+
 En el sector informático existen diferentes riesgos que pueden afectar a la salud de los trabajadores. Aunque normalmente se trabaja en oficinas, también pueden producirse accidentes y problemas derivados de las condiciones del puesto de trabajo.
 
 2.1. Riesgos ergonómicos
